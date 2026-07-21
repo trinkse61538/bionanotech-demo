@@ -1,0 +1,20 @@
+# Nano Tech Bio Fertilizer
+
+Official demo URL: https://bionanotech.khaitringuyen.com
+Language: Vietnamese
+Business: Công ty TNHH Phân bón Sinh học Nano Tech
+Location: Long Xuyên, An Giang, Vietnam
+Phone: 0901 398 866
+Email: info@bionanotech.vn
+
+## Main sections
+- /ve-chung-toi.html — verified company information and items requiring confirmation
+- /san-pham/index.html — product catalog
+- /giai-phap/lua.html — rice solutions
+- /giai-phap/cay-an-trai.html — fruit tree solutions
+- /giai-phap/rau-mau.html — vegetable solutions
+- /kien-thuc/index.html — educational content
+- /lien-he.html — contact and demo consultation form
+
+## Content policy
+This is a demo, not the official company website. Product composition and application must be checked against the latest approved product label. Unverified claims, certifications, distribution partners, and performance figures are intentionally excluded.

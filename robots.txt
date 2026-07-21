@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bionanotech.khaitringuyen.com/sitemap.xml
